@@ -53,14 +53,14 @@ In questo sistema sono coinvolti 3 edifici, ognuno dei quali ha 2 sensori di ril
 
 Cosa dovrebbe fare il client e cosa il server:
 1. Il client invia la rilevazione al server. Formato: temp;umid;data;ora;piano;edificio
-2. Il server controlla se le informazioni sono corrette. Successivamente le salva nel database.
-3. Il client riaggiorna le informazioni e le ri-invia.
+1. Il server controlla se le informazioni sono corrette. Successivamente le salva nel database.
+1. Il client riaggiorna le informazioni e le ri-invia.
 Questa sequenza viene ripetuta in loop.
 
 
 
 
 **Componenti del gruppo:**
-Contardi Giulia F. (capogruppo)
-Mascheroni Giada (vice capogruppo)
+Contardi Giulia F. (capogruppo),
+Mascheroni Giada (vice capogruppo),
 Naccari Thomas
